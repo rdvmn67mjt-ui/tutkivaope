@@ -75,6 +75,10 @@ body {
   box-shadow: 0 10px 30px rgba(0,0,0,0.06);
 }
 
+.analyzer + .analyzer {
+  margin-top: 32px;
+}
+
 textarea {
   width: 100%;
   min-height: 240px;
@@ -87,6 +91,12 @@ textarea {
   line-height: 1.6;
 }
 
+input[type="file"] {
+  margin-top: 12px;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
 button {
   margin-top: 20px;
   border: none;
@@ -96,10 +106,23 @@ button {
   border-radius: 14px;
   font-size: 15px;
   cursor: pointer;
+  transition: opacity 0.2s ease;
 }
 
 button:hover {
   opacity: 0.92;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.button-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 12px;
 }
 
 .results {
@@ -109,6 +132,7 @@ button:hover {
 .metric {
   display: flex;
   justify-content: space-between;
+  gap: 20px;
   padding: 14px 0;
   border-bottom: 1px solid #eee;
 }
@@ -137,4 +161,69 @@ button:hover {
   border-left: 4px solid #111827;
   line-height: 1.6;
   color: #444;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 16px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  background: white;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: top;
+}
+
+th {
+  font-weight: 700;
+  background: #f3f4f6;
+}
+
+td {
+  color: #333;
+}
+
+@media (max-width: 700px) {
+  .hero {
+    padding: 56px 20px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .hero-text {
+    font-size: 18px;
+  }
+
+  .container {
+    padding: 36px 16px 64px;
+  }
+
+  .analyzer {
+    padding: 22px;
+  }
+
+  .metric {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .button-row {
+    flex-direction: column;
+  }
 }
