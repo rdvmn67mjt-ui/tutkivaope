@@ -1,7 +1,7 @@
 import { useState } from "react";
 import "./App.css";
 
-const API_URL = "http://127.0.0.1:8002";
+const API_URL = "https://textinator-backend.onrender.com";
 const PASSWORD = "1234";
 
 export default function App() {
